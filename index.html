@@ -1,229 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shireen Kachroo | Portfolio</title>
-    <link rel="stylesheet" href="Styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shireen Kachroo</title>
+<meta name="description" content="Shireen Kachroo — Computer Science student at JIIT, Noida. Focused on machine learning, NLP, data science pipelines, and systems.">
+
+<meta property="og:title" content="Shireen Kachroo — CS, Data & Software">
+<meta property="og:description" content="Computer Science student at JIIT, Noida. Focused on machine learning, NLP, data science pipelines, and backend systems.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz@1,9..144&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="Styles.css">
 </head>
-
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">SK</a>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a class="header-name" href="#top">Shireen Kachroo</a>
+    <nav class="header-nav" aria-label="Primary">
+      <a href="#about" data-nav="about">about</a>
+      <a href="#work" data-nav="work">work</a>
+      <a href="#writing" data-nav="writing">writing</a>
+      <a href="#contact" data-nav="contact">contact</a>
     </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Primary mobile">
+    <a href="#about">about</a>
+    <a href="#work">work</a>
+    <a href="#writing">writing</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-glow hero-glow-left"></div>
-        <div class="hero-glow hero-glow-right"></div>
-        <div class="hero-content"><br><br>
-            <p class="hero-greeting">Hello, I'm</p>
-            <h1 class="hero-title gradient-text">Shireen Kachroo</h1>
-            <p class="hero-tagline-alt">Data Analytics & Machine Learning Enthusiast</p>
-            <p class="hero-punchline">
-                I love turning data into insights and building things that actually make sense.
-            </p>
-            <div class="hero-buttons">
-                <a href="https://drive.google.com/file/d/1LD2EIHCpzpr3spLk8swbgxbD2iw9iWrQ/view?usp=sharing" class="btn btn-primary">View Resume</a>
-                <a href="#contact" class="btn btn-secondary">Contact Me</a>
-            </div>
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-main">
+      <h1 class="hero-name">
+        <span class="reveal-up" style="--reveal-delay:0ms">Shireen</span>
+        <span class="reveal-up" style="--reveal-delay:90ms">Kachroo</span>
+      </h1>
+      <p class="hero-statement reveal-up" style="--reveal-delay:220ms"><strong>I enjoy understanding how complex systems work under the hood, </strong> from algorithms and NLP models to data pipelines and backend architecture. I am naturally curious about what happens behind the abstractions and enjoy exploring the details.</p>
+      <div class="hero-links reveal-up" style="--reveal-delay:340ms">
+        <a href="https://github.com/ShireenKachroo">GitHub</a>
+        <a href="https://www.linkedin.com/in/shireen-kachroo/">LinkedIn</a>
+        <a href="https://drive.google.com/file/d/1p1PQlzwrnMhvz4IRD3V-cyHK_5DjQpA7/view?usp=drive_link">Resume</a>
+      </div>
+    </div>
+    <div class="hero-meta reveal-up" style="--reveal-delay:440ms">
+      <p class="hero-meta-label">right now</p>
+      <div class="meta-row">
+        <span class="meta-label">deep in</span>
+        <span class="meta-value">Data Science &amp; Machine Learning</span>
+      </div>
+      <div class="meta-row">
+        <span class="meta-label">also exploring</span>
+        <span class="meta-value">DSA, Backend Systems &amp; System Design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>about</p>
+    <div class="about-grid">
+      <div class="about-text reveal-up">
+        <p>I am currently studying Computer Science at JIIT, Noida, and I am someone who enjoys figuring out how things work.</p>
+        <p>I have spent a lot of time solving DSA problems, but I am particularly interested in data science and machine learning. I enjoy working with messy datasets, finding patterns in them, and building models or pipelines that actually make sense of the data.</p>
+        <p>I am also exploring the engineering side of things: databases, operating systems, networking, system design, and backend development, because I want to understand not just how to build something, but how it works when it has to run as a real system.</p>
+        <p>I also like writing about things I learn. It helps me organize my own understanding, and hopefully makes some of the complicated stuff a little easier for someone else to pick up.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THINGS I LIKE THINKING ABOUT -->
+  <section class="section interests" id="interests">
+    <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>things I like thinking about</p>
+    <ul class="interest-list">
+      <li class="reveal-up">
+        <span class="interest-index">01</span>
+        <span class="interest-name">Data Science</span>
+        <span class="interest-q">Turning unstructured text and noisy datasets into structured, interpretable signal.</span>
+        <span class="interest-arrow" aria-hidden="true">↗</span>
+      </li>
+      <li class="reveal-up">
+        <span class="interest-index">02</span>
+        <span class="interest-name">Machine Learning</span>
+        <span class="interest-q">Finding the sweet spot between statistical rigor, model evaluation, and real-world utility.</span>
+        <span class="interest-arrow" aria-hidden="true">↗</span>
+      </li>
+      <li class="reveal-up">
+        <span class="interest-index">03</span>
+        <span class="interest-name">Algorithms &amp; Optimization</span>
+        <span class="interest-q">The part of CS where algorithmic efficiency meets elegant problem solving.</span>
+        <span class="interest-arrow" aria-hidden="true">↗</span>
+      </li>
+      <li class="reveal-up">
+        <span class="interest-index">04</span>
+        <span class="interest-name">Backend &amp; Systems</span>
+        <span class="interest-q">The underlying architecture that makes real-time data streaming and models run reliably.</span>
+        <span class="interest-arrow" aria-hidden="true">↗</span>
+      </li>
+      <li class="reveal-up">
+        <span class="interest-index">05</span>
+        <span class="interest-name">System Design</span>
+        <span class="interest-q">Moving beyond 'it works locally' to 'will it handle scale and network partition gracefully?'</span>
+        <span class="interest-arrow" aria-hidden="true">↗</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section work" id="work">
+  <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>things I have built</p>
+
+  <ul class="project-list">
+<li class="project" data-project="1">
+  <button class="project-trigger" aria-expanded="false" aria-controls="project-1">
+    <span class="project-index reveal-up" style="--reveal-delay:0ms">01</span>
+    <span class="project-main">
+      <span class="project-cat reveal-up" style="--reveal-delay:90ms">NLP · Machine Learning · Social Network Analysis</span>
+      <span class="project-title reveal-up" style="--reveal-delay:180ms">Propaganda Detection &amp; Spread Mitigation</span>
+      <span class="project-hook reveal-up" style="--reveal-delay:280ms">Detecting propaganda in text and studying how it spreads through social networks.</span>
+    </span>
+    <span class="project-arrow" aria-hidden="true">View →</span>
+  </button>
+
+  <div class="project-detail" id="project-1">
+    <p>An integrated machine learning and network analysis system for classifying propaganda in textual content and studying its propagation through social networks.</p>
+
+    <p>The project combines TF-IDF and transformer-based representations with Logistic Regression, BERT, and RoBERTa, using an ensemble approach for classification. For the network analysis component, I modelled propagation using a Barabási–Albert scale-free network and the SI model, using degree and betweenness centrality to identify influential and bridging nodes.</p>
+
+    <p>I also evaluated mitigation strategies such as hub and bridge removal and reducing the infection probability to study their effect on propagation.</p>
+
+    <ul class="project-concepts">
+      <li>TF-IDF &amp; Transformer Embeddings</li>
+      <li>BERT &amp; RoBERTa</li>
+      <li>Ensemble Learning</li>
+      <li>Social Network Analysis</li>
+      <li>SI Propagation Model</li>
+      <li>NetworkX &amp; PyVis</li>
+    </ul>
+
+    <a class="project-github" href="https://github.com/ShireenKachroo/Propagation-and-Mitigation-of-Propaganda-in-Online-Social-Networks" target="_blank" rel="noopener noreferrer">
+      View on GitHub ↗
+    </a>
+  </div>
+</li>
+
+
+<li class="project" data-project="2">
+  <button class="project-trigger" aria-expanded="false" aria-controls="project-2">
+    <span class="project-index reveal-up" style="--reveal-delay:0ms">02</span>
+    <span class="project-main">
+      <span class="project-cat reveal-up" style="--reveal-delay:90ms">Cybersecurity · Anomaly Detection · Data Analytics</span>
+      <span class="project-title reveal-up" style="--reveal-delay:180ms">Retail Insider Threat Detection</span>
+      <span class="project-hook reveal-up" style="--reveal-delay:280ms">Detecting unusual employee activity through behavioral analysis and risk scoring.</span>
+    </span>
+    <span class="project-arrow" aria-hidden="true">View →</span>
+  </button>
+
+  <div class="project-detail" id="project-2">
+    <p>A behavioral analytics system for identifying potential insider threats in a retail environment using user activity data and unsupervised anomaly detection.</p>
+
+    <p>The system identifies unusual behavior without relying on labelled threat data and categorizes users into different risk levels based on their activity patterns. DuckDB is used for querying large activity datasets, while the detection workflow integrates Python, Pandas, NumPy, and Scikit-Learn.</p>
+
+    <p>I also built an interactive Streamlit dashboard with KPIs, filters, anomaly timelines, and visualizations to explore suspicious activity and user risk.</p>
+
+    <ul class="project-concepts">
+      <li>Unsupervised Anomaly Detection</li>
+      <li>Behavioral Risk Scoring</li>
+      <li>DuckDB &amp; SQL</li>
+      <li>Scikit-Learn</li>
+      <li>Streamlit Dashboard</li>
+      <li>Plotly &amp; Matplotlib</li>
+    </ul>
+
+    <a class="project-github" href="https://github.com/ShireenKachroo/Retail-Threat-Detection" target="_blank" rel="noopener noreferrer">
+      View on GitHub ↗
+    </a>
+  </div>
+</li>
+
+
+<li class="project" data-project="3">
+  <button class="project-trigger" aria-expanded="false" aria-controls="project-3">
+    <span class="project-index reveal-up" style="--reveal-delay:0ms">03</span>
+    <span class="project-main">
+      <span class="project-cat reveal-up" style="--reveal-delay:90ms">C++ · DBMS · Query Optimization</span>
+      <span class="project-title reveal-up" style="--reveal-delay:180ms">SQL Query Optimization Engine</span>
+      <span class="project-hook reveal-up" style="--reveal-delay:280ms">Building a query optimizer from scratch to generate more efficient SQL execution plans.</span>
+    </span>
+    <span class="project-arrow" aria-hidden="true">View →</span>
+  </button>
+
+  <div class="project-detail" id="project-3">
+    <p>A C++ implementation that simulates the query compilation and optimization stage of a relational database. The engine parses SQL queries, builds a logical query plan, and applies heuristic and cost-based optimization techniques to transform the initial plan.</p>
+
+    <p>The optimizer implements selection, projection, and limit pushdown, along with join reordering based on table cardinality. A recursive cost model estimates the efficiency of different plans and helps guide the optimization process.</p>
+
+    <p>In benchmark tests, the optimized plan reduced the simulated execution cost from 505,000 to 101,000, representing an 80% reduction compared with the unoptimized plan.</p>
+
+    <ul class="project-concepts">
+      <li>C++</li>
+      <li>SQL Parsing</li>
+      <li>Query Planning</li>
+      <li>Heuristic Optimization</li>
+      <li>Cost-Based Optimization</li>
+      <li>Join Reordering</li>
+    </ul>
+
+    <a class="project-github" href="https://github.com/ShireenKachroo/Query-Optimization-Engine" target="_blank" rel="noopener noreferrer">
+      View on GitHub ↗
+    </a>
+  </div>
+</li>
+
+
+<li class="project" data-project="4">
+  <button class="project-trigger" aria-expanded="false" aria-controls="project-4">
+    <span class="project-index reveal-up" style="--reveal-delay:0ms">04</span>
+    <span class="project-main">
+      <span class="project-cat reveal-up" style="--reveal-delay:90ms">Data Analytics · Machine Learning · Power BI</span>
+      <span class="project-title reveal-up" style="--reveal-delay:180ms">YouTube Watch History Analysis</span>
+      <span class="project-hook reveal-up" style="--reveal-delay:280ms">Analyzing personal viewing data to identify long-term patterns and behavioral segments.</span>
+    </span>
+    <span class="project-arrow" aria-hidden="true">View →</span>
+  </button>
+
+  <div class="project-detail" id="project-4">
+    <p>An end-to-end data analytics project using personal YouTube watch history from 2023–2025 to study viewing patterns and changes in consumption behavior.</p>
+
+    <p>The workflow includes data cleaning, exploratory analysis, and feature engineering around viewing time, frequency, and activity patterns. I used K-Means clustering to identify behavioral segments and evaluated the clusters using the Elbow Method and Silhouette Score.</p>
+
+    <p>The resulting insights were presented through a Power BI dashboard covering temporal trends, channel engagement, and viewing behavior.</p>
+
+    <ul class="project-concepts">
+      <li>Python &amp; Pandas</li>
+      <li>Exploratory Data Analysis</li>
+      <li>Feature Engineering</li>
+      <li>K-Means Clustering</li>
+      <li>Silhouette Score</li>
+      <li>Power BI</li>
+    </ul>
+
+    <a class="project-github" href="https://github.com/ShireenKachroo/YouTube-Watch-History-Analysis-User-Behavior-Insights-Using-Data-Analytics-Machine-Learning" target="_blank" rel="noopener noreferrer">
+      View on GitHub ↗
+    </a>
+  </div>
+</li>
+
+  </ul>
+</section>
+
+
+  <!-- RECENTLY -->
+  <section class="section recently" id="recently">
+    <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>experience</p>
+    <div class="timeline">
+      <div class="timeline-track" aria-hidden="true"><span class="timeline-fill"></span></div>
+      <div class="timeline-content">
+        <p class="recently-when reveal-up">Technology Intern,  June 2026 - July 2026</p>
+        <p class="recently-where reveal-up">Fidelity International</p>
+        <p class="recently-lead reveal-up">During my internship, I contributed to the development of enterprise AI applications focused on document automation and regulatory information retrieval.</p>
+        <p class="recently-lead reveal-up">I developed a Python-based document processing pipeline to standardize 120+ enterprise Standard Operating Procedures (SOPs) across 7 document formats, reducing document processing time to under 2 minutes per document while preserving document structure and formatting.</p>
+        <p class="recently-detail reveal-up">I also worked on an AI-powered document conversion workflow for transforming legacy documents into standardized enterprise SOPs, as well as a regulatory AI assistant built with Snowflake, MCP, and Streamlit. The assistant enabled semantic search and natural language question answering across 5,000+ financial regulatory rules.</p>
+        <p class="recently-detail reveal-up">To make regulatory information easier to access, I designed and implemented a Streamlit interface for AI-assisted regulatory search and document exploration, reducing reliance on manual document searches and improving the consistency of information retrieval.</p>
+
+        <div class="recently-tags reveal-up">
+          <span>Python</span>
+          <span>Document Processing</span>
+          <span>Snowflake</span>
+          <span>RAG</span>
+          <span>LLM</span>
+          <span>Streamlit</span>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title gradient-text">About Me</h2>
-            <div class="about-main glass-card">
-                <p>
-                    I am a B.Tech Computer Science Engineering student with a strong interest in Data Analytics and Machine Learning.
-                </p>
-                <p>
-                    I enjoy working with data, cleaning it, exploring patterns, and building models
-                    that can solve real-world problems. Alongside ML, I actively work on strengthening
-                    my core programming skills, because I believe good engineers understand
-                    systems end-to-end.
-                </p>
-                <p>
-                    I am consistent with DSA problem-solving, have solved 500+ problems on LeetCode, and
-                    love learning by building projects rather than just following tutorials.
-                </p>
-                <p class="about-final">
-                    Currently, I am looking for internship opportunities where I can apply my skills,
-                    learn from real-world challenges, and grow as a software engineer.
-                </p>
-            </div>
-        </div>
-    </section>
+  <!-- THE RABBIT HOLES I'M IN -->
+  <section class="section learning" id="learning">
+    <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>the rabbit holes I am in</p>
+    <div class="learning-cloud">
+      <span class="lw lw-lg reveal-up">Data Science</span>
+      <span class="lw lw-lg reveal-up">Machine Learning &amp;  NLP</span>
+      <span class="lw lw-sm reveal-up">Backend Concepts</span>
+      <span class="lw lw-md reveal-up">System Design</span>
+      <span class="lw lw-sm reveal-up">Operating Systems</span>
+      <span class="lw lw-lg reveal-up">DSA</span>
+      <span class="lw lw-sm reveal-up">Computer Networks</span>
+      <span class="lw lw-md reveal-up">Generative AI</span>
+      <span class="lw lw-sm reveal-up">DBMS &amp; SQL</span>
+    </div>
+    <p class="learning-note reveal-up">but, the list keeps growing faster than my free time.</p>
+  </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title gradient-text">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card glass-card" onclick="window.open('https://github.com/ShireenKachroo/CUSTOMER_CHURN_ANALYSIS', '_blank')">
-                    <h3>Customer Churn Analysis</h3>
-                    <br>
-                        <p>Built an end-to-end Machine Learning project that predicts customer churn using structured customer data.
-                            The project covers the complete ML lifecycle, from data preprocessing and feature engineering to model training,
-                            evaluation, and deployment with a Flask-based web interface.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">scikit-learn</span>
-                        <span class="tech-tag">Flask</span>
-                        <span class="tech-tag">Render (deployment)</span>
-                    </div>
-                </div>
+  <!-- WRITING -->
+  <section class="section writing" id="writing">
+    <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>notes from the rabbit hole</p>
+    <p class="writing-lead reveal-up">I write about data science, machine learning, and computer science, breaking down technical concepts in a clear and accessible way.</p>
+    <ul class="writing-list">
+      <li class="reveal-up">
+        <a href="https://medium.com/@kachrooshireen3">
+              <span class="writing-title">Read my technical articles &amp; writings</span>
+          <span class="writing-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ul>
+  </section>
 
-                <div class="project-card glass-card" onclick="window.open('https://github.com/ShireenKachroo/ML-Based-Misinformation-Detection-and-Spread-Analysis-using-SNA', '_blank')">
-                    <h3>ML Based Misinformation Detection & Spread Analysis Using SNA</h3><br>
-                    <p>This project combines machine learning and Social Network Analysis to
-                        detect misinformation and simulate its spread using an SIR model,
-                        providing insights into how misinformation originates, propagates, and can be mitigated online.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Matplotlib</span>
-                        <span class="tech-tag">scikit-learn</span>
-                        <span class="tech-tag">NetworkX</span>
-                        <span class="tech-tag">Beautiful-Soup</span>
-                    </div>
-                </div>
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <p class="section-label reveal-up"><span class="dot" aria-hidden="true"></span>get in touch</p>
+    <h2 class="contact-headline reveal-up">Say Hi!</h2>
+    <p class="contact-lead reveal-up">Whether you want to discuss data science, collaborate on machine learning projects, explore system design, or just talk tech - my inbox is always open.</p>
+    <ul class="contact-list reveal-up">
+      <li><a href="mailto:kachrooshireem3@gmail.com">Email</a></li>
+      <li><a href="https://github.com/kachrooshireen3">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/kachrooshireen3">LinkedIn</a></li>
+      <li><a href="https://medium.com/@kachrooshireen3">Medium</a></li>
+      <li><a href="https://x.com/shireen_3030">X</a></li>
+    </ul>
+  </section>
 
-                <div class="project-card glass-card" onclick="window.open('https://github.com/ShireenKachroo/YouTube-Watch-History-Analysis-User-Behavior-Insights-Using-Data-Analytics-Machine-Learning', '_blank')">
-                    <h3>YouTube Watch History Analysis</h3><br>
-                    <p>Built a privacy-aware, end-to-end data analytics and machine learning project
-                        that analyzes personal YouTube watch history data to uncover viewing patterns,
-                        behavioral trends, and user personas using exploratory data analysis, feature engineering,
-                        and unsupervised learning.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Matplotlib</span>
-                        <span class="tech-tag">scikit-learn</span>
-                        <span class="tech-tag">Microsoft Power BI</span>
-                    </div>
-                </div>
+</main>
 
-                <div class="project-card glass-card" onclick="window.open('https://github.com/ShireenKachroo/Indian-Fashion-Analytics', '_blank')">
-                    <h3>Indian Fashion Analytics Dashboard</h3><br>
-                    <p>This project presents an end-to-end data analytics workflow to analyze Indian fashion trends
-                        using real e-commerce data from Myntra. The goal is to uncover insights related to brand popularity,
-                        gender-based preferences, price segmentation, and color trends, and prepare a clean dataset for BI dashboarding.
-                        The project focuses on data cleaning, exploratory data analysis (EDA), 
-                        visualization, and dashboard-ready data preparation.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Matplotlib</span>
-                        <span class="tech-tag">EDA</span>
-                        <span class="tech-tag">Microsoft Power BI</span>
-                    </div>
-                </div>
+<footer class="site-footer">
+  <p class="footer-name">Shireen Kachroo</p>
+  <p class="footer-meta">© <span id="year"></span></p>
+</footer>
 
-                <div class="project-card glass-card" onclick="window.open('https://shireenkachroo.github.io/Mysterious-Number/', '_blank')">
-                    <h3>Mysterious Number Game</h3><br>
-                    <p>Mysterious-Number is an interactive web-based game where players try to guess a hidden number between
-                        1 and 100 within a limited number of attempts. The game provides feedback after each guess
-                        to indicate how close the player’s guess is to the hidden number.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">HTML</span>
-                        <span class="tech-tag">CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                </div>
-
-                <div class="project-card glass-card" onclick="window.open('https://github.com/ShireenKachroo/Travel-Planner-Cpp', '_blank')">
-                    <h3>Travel Planner</h3><br>
-                    <p>Travel-Planner-Cpp is a console-based application that allows users to plan their trips efficiently
-                        using the basic concepts of Object-Oriented Programming (OOP) in C++.
-                        The project demonstrates the use of classes, objects, and data encapsulation to manage travel-related information.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">C++</span>
-                        <span class="tech-tag">STL</span>
-                        <span class="tech-tag">Object-Oriented Programming</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title gradient-text">Skills</h2>
-            <div class="skills-grid">
-                <span class="skill-badge">C++</span>
-                <span class="skill-badge">Python</span>
-                <span class="skill-badge">Matplotlib</span>
-                <span class="skill-badge">Pandas</span>
-                <span class="skill-badge">scikit-learn</span>
-                <span class="skill-badge">SQL</span>
-                <span class="skill-badge">Microsoft Excel</span>
-                <span class="skill-badge">Microsoft Power BI</span>
-                <span class="skill-badge">Data Cleaning</span>
-                <span class="skill-badge">EDA</span>
-                <span class="skill-badge">Machine Learning</span>
-                <span class="skill-badge">HTML5</span>
-                <span class="skill-badge">CSS3</span>
-                <span class="skill-badge">JavaScript</span>
-                <span class="skill-badge">GitHub</span>
-                <span class="skill-badge">Data Structures & Algorithms</span>
-                <span class="skill-badge">Object-Oriented Programming</span>
-                <span class="skill-badge">DBMS</span>
-                <span class="skill-badge">OS</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title gradient-text">Let's build something meaningful together!</h2>
-            <div class="contact-methods-row">
-                <a href="mailto:kachrooshireen3@gmail.com" class="contact-card glass-card">
-                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-                    <div class="contact-info">
-                        <div class="contact-label">Email</div>
-                        <div class="contact-value">kachrooshireen3@gmail.com</div>
-                    </div>
-                </a>
-                <a href="https://www.linkedin.com/in/shireen-kachroo-1b9347284/" target="_blank" class="contact-card glass-card">
-                    <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-                    <div class="contact-info">
-                        <div class="contact-label">LinkedIn</div>
-                        <div class="contact-value">Shireen Kachroo</div>
-                    </div>
-                </a>
-                <a href="https://github.com/ShireenKachroo" target="_blank" class="contact-card glass-card">
-                    <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
-                    <div class="contact-info">
-                        <div class="contact-label">GitHub</div>
-                        <div class="contact-value">ShireenKachroo</div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>Built with &hearts; by Shireen Kachroo.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
