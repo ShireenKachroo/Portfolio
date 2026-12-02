@@ -1,0 +1,73 @@
+/* ==========================================================================
+   responsive.css — designed per breakpoint, not just shrunk.
+   Tablet: <= 62rem (992px)   Mobile: <= 44rem (704px)
+   ========================================================================== */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 62rem) {
+  .hero-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); min-height: 0; }
+  .note--a { left: -8%; }
+  .about-grid .section-title { grid-column: 1 / -1; position: static; max-width: 20ch; }
+  .about-copy { grid-column: 1 / span 9; }
+  .now-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .now-item:nth-child(n) { margin-top: 0; }
+  .now-item:nth-child(even) { margin-top: 1.5rem; }
+  .project--featured { display: block; }
+  .project--featured .project-body { padding-top: var(--space-4); max-width: 38rem; }
+  .project--second { grid-column: 1 / span 7; }
+  .project--slot { grid-column: 6 / span 7; margin-top: 0; }
+  .contact-grid { gap: var(--space-5); }
+  .split > h2 { grid-column: 1 / -1; }
+  .split > .split-body { grid-column: 1 / -1; }
+  .article-link { grid-template-columns: minmax(0, 8rem) minmax(0, 1fr) auto; gap: var(--space-2) var(--space-4); }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 44rem) {
+  :root { --header-h: 3.5rem; }
+
+  /* Mobile navigation: a full-width sheet under the header */
+  .nav-toggle { display: block; }
+  .site-nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: var(--space-3) var(--gutter) var(--space-4);
+    background: var(--ivory); border-bottom: 1px solid var(--line);
+    visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity 0.25s, transform 0.3s var(--ease), visibility 0s 0.3s; }
+  .site-nav.is-open { visibility: visible; opacity: 1; transform: none; transition: opacity 0.25s, transform 0.3s var(--ease), visibility 0s; }
+  .nav-list { flex-direction: column; gap: 0; }
+  .nav-list a { display: block; padding: 0.9rem 0; font-size: var(--step-0); border-bottom: 1px solid var(--line); }
+  .nav-list a::after { display: none; }
+  .nav-resume { align-self: flex-start; margin-top: var(--space-3); padding: 0.7rem 1.4rem; }
+
+  /* Hero: text first, illustration below with notes in a row */
+  .hero-grid { grid-template-columns: 1fr; gap: var(--space-5); }
+  .hero-art { width: min(100%, 20rem); aspect-ratio: auto; padding-top: 1rem; }
+  .hero-shape { height: 92%; }
+  .hero-mascot { width: 80%; }
+  .note { position: static; }
+  .hero-notes { display: flex; gap: var(--space-4); justify-content: center; margin-top: var(--space-2); position: relative; }
+  .note svg { display: none; }
+
+  .now-list { grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-5); }
+  .now-item:nth-child(n) { margin-top: 0; }
+
+  /* 12-column grids need room for their gutters; on phones switch to simple stacking */
+  .work-grid, .about-grid, .split { display: block; }
+  .about-copy { margin-top: var(--space-4); }
+  .split { padding-block: var(--space-5); }
+  .split > .split-body { margin-top: var(--space-3); }
+  .project { margin-bottom: var(--space-6); }
+  .project--featured .project-body { padding-top: var(--space-3); }
+  .project--slot { margin-top: 0; }
+  .work-head .peek-corner { position: static; width: 6.5rem; margin: var(--space-3) 0 0 auto; }
+
+  .writing-head, .page-head-grid { grid-template-columns: 1fr; }
+  .writing-art, .page-art { width: 7rem; order: -1; }
+  .article-link { grid-template-columns: 1fr; gap: var(--space-1); padding: var(--space-3) 0; }
+  .article-meta { white-space: normal; }
+
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-art { order: -1; width: 13rem; }
+  .footer-inner { flex-direction: column; }
+}
+
+/* Large screens: keep the hero from stretching */
+@media (min-width: 90rem) { :root { --container: 76rem; } }
