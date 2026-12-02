@@ -1,0 +1,59 @@
+/* ==========================================================================
+   variables.css — every colour, font, size and spacing value lives here.
+   Change a value once and the whole site follows.
+   ========================================================================== */
+:root {
+  /* ---- Colour ---- */
+  --ivory: #F5F2EB;          /* page background */
+  --ivory-deep: #ECE7DA;     /* placeholders, subtle surfaces */
+  --ink: #292820;            /* primary text */
+  --ink-soft: #5A584B;       /* secondary text (AA on ivory) */
+  --sage: #89977C;           /* primary accent (decorative) */
+  --sage-deep: #55664A;      /* sage used for TEXT — passes AA on ivory */
+  --sage-wash: #E4E8DA;      /* sage tint for bands and shapes */
+  --peach: #D9A58E;          /* secondary accent (decorative) */
+  --peach-wash: #F4E2D8;
+  --lavender: #C9BBD8;       /* occasional accent */
+  --lavender-wash: #E9E3F0;
+  --line: rgba(41, 40, 32, 0.16);
+  --line-strong: rgba(41, 40, 32, 0.4);
+
+  /* ---- Mascot colours (used inside the SVG) ---- */
+  --blob-body: #FBF1E0;
+  --blob-line: #5A4636;
+  --blob-eye: #33261D;
+  --blob-blush: #E8A28C;
+
+  /* ---- Typography ---- */
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-hand: "Caveat", "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+
+  /* Fluid type scale */
+  --step--1: clamp(0.84rem, 0.82rem + 0.1vw, 0.92rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.12rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+  --step-2: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --step-3: clamp(1.95rem, 1.5rem + 2.1vw, 3.1rem);
+  --step-4: clamp(2.5rem, 1.5rem + 3.4vw, 4.25rem);   /* hero only */
+  --hand-size: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
+
+  /* ---- Spacing ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.875rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --space-7: clamp(4rem, 3rem + 5vw, 7.5rem);   /* section rhythm */
+
+  /* ---- Layout ---- */
+  --container: 72rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --header-h: 4rem;
+  --radius: 6px;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.22, 0.8, 0.3, 1);
+  --dur: 0.5s;
+}
