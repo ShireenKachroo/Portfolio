@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Shireen Kachroo</title>
+<meta name="description" content="Projects by Shireen: CyberSentinel, an agentic cybersecurity investigation system, and a study of propaganda detection and spread in social networks.">
+<meta name="theme-color" content="#F5F2EB">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects | Shireen Kachroo">
+<meta property="og:description" content="Projects by Shireen: CyberSentinel, an agentic cybersecurity investigation system, and a study of propaganda detection and spread in social networks.">
+
+<meta property="og:image" content="assets/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..500&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Caveat:wght@500..700&display=swap">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/mascot.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html" aria-label="shireen., home">shireen<span class="wordmark-dot">.</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Open menu</span><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <ul class="nav-list">
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" aria-current="page">Work</a></li>
+      <li><a href="writing.html">Writing</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a class="nav-resume" href="https://drive.google.com/file/d/1p1PQlzwrnMhvz4IRD3V-cyHK_5DjQpA7/view?usp=drive_link" target="_blank" rel="noopener">Resume<span class="sr-only"> (opens in a new tab)</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head-grid">
+      <div>
+        <h1 class="page-title">Things I have built.</h1>
+        <p class="page-lede">A collection of projects, experiments and ideas I have explored by building them.</p>
+      </div>
+      <div class="page-art page-art--wide" data-mascot data-pose="coding" data-expression="thinking" data-gaze data-hover="excited"></div>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <section class="split" id="cybersentinel" aria-labelledby="p1">
+      <h2 id="p1">CyberSentinel</h2>
+      <div class="split-body">
+        <p class="project-sub">Agentic cybersecurity incident detection and investigation using anomaly detection and attack graphs.</p>
+        <p>A cybersecurity investigation system combining anomaly detection, attack graphs and an AI-powered investigation workflow. A major academic project.</p>
+        <p class="stack">Python, Isolation Forest, LangGraph, Gemini/ Groq API, NetworkX, Streamlit</p>
+        <figure class="project-figure">
+          <img src="assets/images/cybersentinel.png" alt="CyberSentinel project visualization" loading="lazy">
+        </figure>
+        <details class="case-study">
+  <summary>
+    <span>Explore case study</span>
+    <span class="case-study-icon" aria-hidden="true">+</span>
+  </summary>
+
+  <div class="case-study-content">
+        <h3>The problem</h3>
+        <p>
+          Detecting unusual network traffic is only the first step in a
+          cybersecurity investigation. Understanding how suspicious events
+          relate to each other requires further analysis.
+        </p>
+
+        <h3>The approach</h3>
+
+        <h4>01. Network anomaly detection</h4>
+        <p>
+          Used the CICIDS2017 dataset to build a network traffic preprocessing
+          and anomaly detection pipeline. An Isolation Forest model was trained
+          on benign traffic to identify unusual network flows.
+        </p>
+
+        <h4>02. Connecting related activity</h4>
+        <p>
+          Organised suspicious activity into events and represented their
+          relationships through attack graphs, making connections between
+          potentially related activities easier to investigate.
+        </p>
+
+        <h4>03. Agent-assisted investigation</h4>
+        <p>
+          Built a LangGraph-based investigation workflow using the Gemini API.
+          The agent uses dedicated tools to examine event details, related
+          events, host history, temporal paths and supporting flow evidence.
+        </p>
+
+        <h3>What I learned</h3>
+        <p>
+          This project brought together network traffic analysis, unsupervised
+          learning, graph modelling and tool-using AI agents. It also helped
+          me understand the difference between identifying an anomaly and
+          investigating the context behind it.
+        </p>
+
+      </div>
+    </details>
+      </div>
+    </section>
+
+    <section class="split" id="propaganda-detection" aria-labelledby="p2">
+      <h2 id="p2">Propaganda Detection &amp; Mitigation</h2>
+      <div class="split-body">
+        <p>A project exploring propaganda detection in online social networks using machine learning, transformer-based models and network simulation.</p>
+        <p>It classifies text with TF-IDF and transformer representations (Logistic Regression, BERT, RoBERTa), then models how propaganda spreads on a scale-free network using an SI model, and tests mitigation strategies such as removing hubs and bridge nodes.</p>
+        <p class="stack">Python, Logistic Regression, RoBERTa, NetworkX, PyVis</p>
+        <figure class="project-figure">
+          <img
+            src="assets/images/propaganda.png"
+            alt="Network visualization from the propaganda detection and mitigation project"
+            loading="lazy"
+          >
+        </figure>
+        <p class="project-actions"><a class="text-link" href="https://github.com/ShireenKachroo/Propagation-and-Mitigation-of-Propaganda-in-Online-Social-Networks" target="_blank" rel="noopener">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+    </section>
+
+    <!-- <section class="split" id="next-product" aria-labelledby="p3">
+      <h2 id="p3">A product for real users</h2>
+      <div class="split-body">
+        <div class="slot-box">
+          <span class="hand">reserved</span>
+          <p class="project-desc">A slot for something I plan to build and launch for actual users. There’s nothing to show yet, and I’ll only add it once it exists.</p>
+        </div>
+      </div>
+    </section> -->
+
+    <section class="split" aria-labelledby="p4">
+      <h2 id="p4">More experiments</h2>
+      <div class="split-body">
+        <ul class="list-plain">
+          <li><h3><a class="text-link" href="https://github.com/ShireenKachroo/Retail-Threat-Detection" target="_blank" rel="noopener">Retail Insider Threat Detection</a></h3><p>Unsupervised anomaly detection over employee activity data, with risk scoring and a Streamlit dashboard.</p></li>
+          <li><h3><a class="text-link" href="https://github.com/ShireenKachroo/Query-Optimization-Engine" target="_blank" rel="noopener">SQL Query Optimization Engine</a></h3><p>A C++ simulation of a database query optimizer: parsing, logical plans, and heuristic and cost-based optimization.</p></li>
+          <li><h3><a class="text-link" href="https://github.com/ShireenKachroo/YouTube-Watch-History-Analysis-User-Behavior-Insights-Using-Data-Analytics-Machine-Learning" target="_blank" rel="noopener">YouTube Watch History Analysis</a></h3><p>Clustering three years of personal viewing data into behavioural segments, with a Power BI dashboard.</p></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Shireen Kachroo</p>
+    <a class="text-link" href="#top">Back to top</a>
+  </div>
+</footer>
+<script src="js/mascot.js" defer></script>
+<script src="js/content.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/interactions.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
